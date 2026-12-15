@@ -11,7 +11,7 @@ Phần cài đặt còn kèm mã của các thư viện bên thứ ba; thông b�
 <https://polyformproject.org/licenses/shield/1.0.0>
 
 Required Notice: Copyright (c) 2026 Hoàng Anh - MakeIt
-Licensor Line of Business: Collab — local canvas where designers and coding agents review, refine and hand off frontend builds (https://github.com/anhphamwork99/collab)
+Licensor Line of Business: Collab — local canvas where designers and coding agents review, refine and hand off frontend builds (https://github.com/MakeIT-POD/collab)
 
 ## Acceptance
 
