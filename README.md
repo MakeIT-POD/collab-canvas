@@ -9,7 +9,7 @@ Repo này chỉ chứa bản phát hành. Mã nguồn nằm ở một repo riên
 Cần Node.js 22 trở lên, macOS hoặc Linux.
 
 ```sh
-npm install --global --ignore-scripts https://github.com/anhphamwork99/collab-canvas/releases/latest/download/collab-canvas-cli.tgz &&
+npm install --global --ignore-scripts https://github.com/MakeIT-POD/collab-canvas/releases/latest/download/collab-canvas-cli.tgz &&
   "$(npm prefix --global)/bin/collab" skill install
 ```
 
@@ -31,7 +31,7 @@ Bạn hãy cài Collab cho máy này và mở canvas cho repo đang làm việc.
    Cần Node 22 trở lên, macOS hoặc Linux. Thiếu Node, Node cũ hơn 22, hoặc máy Windows thì dừng lại, báo tôi và đề xuất cách cài Node 22 — đừng tự cài.
 
 2. Cài Collab bằng đúng một lệnh, không dùng sudo:
-   npm install --global --ignore-scripts https://github.com/anhphamwork99/collab-canvas/releases/latest/download/collab-canvas-cli.tgz &&
+   npm install --global --ignore-scripts https://github.com/MakeIT-POD/collab-canvas/releases/latest/download/collab-canvas-cli.tgz &&
      "$(npm prefix --global)/bin/collab" skill install
    npm cài CLI, sau đó lệnh `skill install` phải trả JSON có `ok: true`. Nếu CLI đã có mà thiếu skill, chỉ cần chạy `collab skill install`.
 
@@ -60,12 +60,12 @@ collab open
 
 Lệnh in ra link canvas và giữ nó chạy nền. Đóng bằng `collab stop`.
 
-Máy không vào được mạng để tải: lấy tệp `.tgz` ở [trang Releases](https://github.com/anhphamwork99/collab-canvas/releases/latest) rồi `npm install --global ./collab-canvas-cli.tgz`.
+Máy không vào được mạng để tải: lấy tệp `.tgz` ở [trang Releases](https://github.com/MakeIT-POD/collab-canvas/releases/latest) rồi `npm install --global ./collab-canvas-cli.tgz`.
 
 ## Cập nhật
 
 ```sh
-collab upgrade --from https://github.com/anhphamwork99/collab-canvas/releases/latest/download/collab-canvas-cli.tgz
+collab upgrade --from https://github.com/MakeIT-POD/collab-canvas/releases/latest/download/collab-canvas-cli.tgz
 ```
 
 Lệnh này cài bản mới, đồng bộ skill và mở lại canvas đang chạy. Muốn ghim một bản cụ thể thì dùng tag: `…/releases/download/v0.3.0/collab-canvas-cli.tgz`.
